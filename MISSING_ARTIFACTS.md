@@ -1,10 +1,29 @@
 # MISSING_ARTIFACTS — files to supply from the original experiment machine
 
+> ## RESOLVED (v0.2.0, 2026-07-20) — nothing material remains missing
+>
+> All artifacts requested below have arrived from the original experiment machine and
+> are now in this repository:
+>
+> - **Item 1 (benchmark dataset)** → `dataset/agent_audit_40doc/` (40 docs / 2,940
+>   sentences / 200 questions / 608 evidence IDs, `manifest.json` present — exact match
+>   to the manuscript's stated counts).
+> - **Item 2 (validated pilot scripts + config)** → `pipeline/verification_pilot/scripts/`
+>   and `pipeline/three-pack/config.yaml`.
+> - **Item 3 (main Executor artifacts)** → `supplement/c2ges_role_selective_graph/`
+>   (all 7 files, including `cv_protocol.json` and `metadata.json`). Independently
+>   verified against the manuscript: **108/108 checks pass**, closing the P0-4
+>   evidence-completeness gap; the fixed-legacy condition is fully evidenced.
+> - **Item 4 run order** was executed: the three prepared baselines ran end-to-end on
+>   the placed workspace — results in `baseline_runs/` (see `RESULTS_SUMMARY.md`).
+>
+> The text below is retained unchanged as the historical request record.
+
 The original C2GES experiment workspace
 (`.../paper_workspace/workspaces/c2ges-causal-mechanism-ieeeaccess/`, previously at
 `/media/lenovo/data2/cja/GridMind/references/AutoResearchClaw/paper_workspace/workspaces/c2ges-causal-mechanism-ieeeaccess`)
-is **not in this repository**. Without it, no new baseline results can be produced.
-This is the exact request list; each item says what it unlocks and where to put it.
+was **not originally in this repository**. This was the exact request list; each item
+says what it unlocked and where it was placed.
 
 Exact original-machine paths recorded inside the in-package supplement
 (`source/supplement/bm25_k_sensitivity/summary.json`, run 2026-06-26T16:01:35Z,
